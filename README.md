@@ -16,7 +16,7 @@ The dataset is not included in this repository; please download it from Kaggle. 
 The paper uses the data in two experiments:
 
 - **Individual years:** binary classification (benign or malicious) with 5-fold cross-validation.
-- **Combined years:** three-class classification (benign, malicious or outlier) with a 70:30 split. **This is the experiment in the notebook.**
+- **Combined years:** three-class classification (benign, malicious or outlier) with a 70:30 split.
 
 ## Method (combined data)
 
